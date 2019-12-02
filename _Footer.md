@@ -1,0 +1,1 @@
+<img src="https://github.com/Mesabloo/blob/blob/master/assets/icon.png" align=left width=32px alt="Blob icon" /> Copyright © 2019 Mesabloo
